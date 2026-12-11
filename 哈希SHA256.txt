@@ -1,4 +1,4 @@
 运行命令：
-certutil -hashfile proxy_webui.py SHA256
+certutil -hashfile proxy_webui_v3.py SHA256
 proxy_webui.py：
-5082ab4ff94e2924ab71df417dea097923f921cefde8ceb92b51a10933bfc411
+c4c49a695a34602ab791bcd386bcc18cd0297e8a457e2b9f551e5c56c3f3dfc2

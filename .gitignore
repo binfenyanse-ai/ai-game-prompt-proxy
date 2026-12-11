@@ -1,0 +1,16 @@
+# 压缩包
+*.zip
+*.7z
+*.rar
+
+# Office 文档
+*.pptx
+*.ppt
+*.docx
+*.doc
+
+
+
+# 日志、运行时生成
+*.log
+*.ini.local
